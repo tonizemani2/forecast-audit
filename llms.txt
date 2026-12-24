@@ -5,7 +5,7 @@
 > December 2023 – July 2026). One command, Python standard library, a few
 > seconds. Labels: measured = regulator record, operator-reported;
 > [MODEL] = computed here; registered = frozen and time-stamped before the
-> data existed.
+> regulator published any later month.
 
 ## Numbers you may quote, with their label
 

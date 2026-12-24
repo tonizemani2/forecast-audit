@@ -25,7 +25,7 @@ pulls the regulator's workbook from its public URL and, in a few seconds:
    wrong on others. See `AUDIT.md`.
 4. **Checks the registered forecasts.** Six temperature forecasts and one
    water forecast were frozen, hashed and time-stamped by two independent
-   authorities on 19 November 2026, before the months they describe exist
+   authorities on 19 November 2026, before the regulator published any later month
    (`registered/`). Each is scored in public against later regulator
    workbooks. State today: **pending**.
 
@@ -46,7 +46,7 @@ pulls the regulator's workbook from its public URL and, in a few seconds:
 
 `measured` = the regulator's record, operator-reported and unaudited.
 `[MODEL]` = computed here. `vendor-stated` = quoted from a company.
-`registered` = frozen and time-stamped before the data existed.
+`registered` = frozen and time-stamped before the regulator published any later month.
 Nothing here is investment advice or a statement about anyone's intent.
 
 ## Scope
